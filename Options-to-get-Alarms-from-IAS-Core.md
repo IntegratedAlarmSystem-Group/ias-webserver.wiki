@@ -1,0 +1,1 @@
+This page is intended to compare options regarding the connection between the IAS Core and the IAS Web Server (Work in Progress)
